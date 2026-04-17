@@ -28,3 +28,5 @@ index = np.argmax(prediction)
 print(f'prediction is{class_names[index]}')
 
 plt.show()
+
+#A deep learning image classifier built using TensorFlow and trained on the CIFAR-10 dataset. The model predicts object categories (e.g., horse, car, dog) from input images using a Convolutional Neural Network (CNN).
